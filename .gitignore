@@ -1,0 +1,5 @@
+.env
+.venv
+pytania*
+__pycache__/
+*.pyc
